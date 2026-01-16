@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Test Bootstrap</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary custom-navbar px-4">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">
+      <img src="logo-min-remaster.png" alt="Logo" width="90" height="60" class="img-fluid">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse " id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Link</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Dropdown
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Action</a></li>
+            <li><a class="dropdown-item" href="#">Another action</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Something else here</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <button class="btn btn-outline-success" type="submit">Suscribirse a Prime</button>
+      </form>
+    </div>
+  </div>
+</nav>
+<div class="container-fluid px-5 mt-5">
+    
+    <!-- Row principal -->
+    <div class="row">
+      
+      <!-- COLUMNA 1: 6/12 (50%) -->
+      <div class="col-md-6 px-0">
+        <h1>PELICULAS,SERIES Y MUCHO MAS</h1>
+
+        <h3>Disfruta de series y películas populares, 
+          así como envíos gratis y rápidos desde Estados 
+          Unidos por $24,900 COP/mes, o ahorra 44% con 
+          una suscripción anual de $165,600 COP 
+          ($13,800 COP/mes)*. Paga con tu tarjeta de crédito 
+          o débito y comienza tu prueba gratis de 30 días.</h3>
+        <button type="button" class="btn btn-primary btn-sm custom-white-btn">Large button</button>
+        <br>
+        <h5 class="px-5">o</h5>
+        <br>
+        <button type="button" class="btn btn-primary btn-sm custom-white-btn">Large button</button>
+        <br><br>
+        <h5>Cancela Cuando quieras</h5>
+      </div>
+      
+      <!-- COLUMNA 2: 6/12 (50%) -->
+      <div class="col-md-6 px-0">
+        <img src="inicioDer.png">
+        </div>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
